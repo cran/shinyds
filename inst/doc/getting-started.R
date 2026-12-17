@@ -59,6 +59,19 @@ library(shinyds)
 
 ## -----------------------------------------------------------------------------
 #| eval: false
+# ui <- bslib::page_fluid(
+#   use_designsystemet(theme = "my-theme.css"),
+#   ds_button("Save", inputId = "save", `data-color` = "brand")
+# )
+
+
+## -----------------------------------------------------------------------------
+#| eval: false
+# shiny::runApp(system.file("examples/custom-theme", package = "shinyds"))
+
+
+## -----------------------------------------------------------------------------
+#| eval: false
 # # label first, then inputId
 # ds_button("Click me",  inputId = "btn1", variant = "primary")
 # ds_button("Secondary", inputId = "btn2", variant = "secondary")
